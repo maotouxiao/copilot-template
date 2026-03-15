@@ -1,0 +1,33 @@
+# Core
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Data Sources
+finnhub-python>=2.4.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Embedding
+sentence-transformers>=2.2.0
+torch>=2.0.0
+numpy>=1.24.0
+
+# Database (Supabase + pgvector)
+supabase>=2.0.0
+psycopg2-binary>=2.9.0
+sqlalchemy>=2.0.0
+pgvector>=0.2.0
+
+# LLM
+openai>=1.0.0
+
+# UI
+streamlit>=1.30.0
+
+# Scheduling (for local dev)
+apscheduler>=3.10.0
+
+# Testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
