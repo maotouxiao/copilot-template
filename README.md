@@ -58,8 +58,8 @@ quant-agent/
 ### 1. Clone & Setup
 
 ```bash
-git clone https://github.com/maotouxiao/quant-agent.git
-cd quant-agent
+git clone https://github.com/maotouxiao/copilot-template.git
+cd copilot-template
 python -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
@@ -113,4 +113,4 @@ MIT
 ## 📬 Links
 
 - **Articles**: Coming soon on Medium
-- **GitHub**: [github.com/maotouxiao/quant-agent](https://github.com/maotouxiao/quant-agent)
+- **GitHub**: [github.com/maotouxiao/copilot-template](https://github.com/maotouxiao/copilot-template)
